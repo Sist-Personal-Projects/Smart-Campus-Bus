@@ -1,0 +1,173 @@
+.timeline {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: var(--spacing-md);
+}
+
+.timelineHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-md);
+  padding-bottom: var(--spacing-sm);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.timelineTitle {
+  font-size: var(--font-label-md-size);
+  font-weight: var(--font-label-md-weight);
+  letter-spacing: var(--font-label-md-letter-spacing);
+  text-transform: uppercase;
+  color: var(--color-on-surface);
+}
+
+.totalStops {
+  font-size: var(--font-label-sm-size);
+  font-weight: 600;
+  color: var(--color-primary-blue);
+  background-color: var(--color-primary-fixed);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+.timelineList {
+  display: flex;
+  flex-direction: column;
+}
+
+.stopItem {
+  display: flex;
+  gap: var(--spacing-md);
+  min-height: 52px;
+}
+
+.indicatorCol {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 24px;
+}
+
+.node {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 2px solid var(--color-outline-variant);
+  background-color: var(--color-surface-container-lowest);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 2;
+  transition: all var(--transition-fast);
+}
+
+.line {
+  flex: 1;
+  width: 2px;
+  background-color: var(--color-outline-variant);
+  margin: 2px 0;
+}
+
+/* ── Passed State ── */
+.passed .node {
+  background-color: var(--color-primary-blue);
+  border-color: var(--color-primary-blue);
+  color: #ffffff;
+}
+
+.passed .line {
+  background-color: var(--color-primary-blue);
+}
+
+/* ── Current State ── */
+.current .node {
+  width: 26px;
+  height: 26px;
+  background-color: var(--color-orange-accent);
+  border-color: #ffffff;
+  color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(242, 140, 24, 0.3);
+}
+
+.busMarkerIcon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.pingRing {
+  position: absolute;
+  inset: -6px;
+  border: 2px solid var(--color-orange-accent);
+  border-radius: 50%;
+  animation: ping 1.5s cubic-bezier(0, 0, 0.2, 1) infinite;
+}
+
+/* ── Upcoming State ── */
+.upcoming .node {
+  background-color: var(--color-surface-container-lowest);
+  border-color: var(--color-outline-variant);
+}
+
+.contentCol {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  padding-bottom: var(--spacing-sm);
+}
+
+.stopMeta {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.stopName {
+  font-size: var(--font-body-sm-size);
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.stopOrder {
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+}
+
+.stopStatus {
+  margin-top: 2px;
+  font-size: 12px;
+}
+
+.statusPassed {
+  color: var(--color-outline);
+}
+
+.statusCurrent {
+  color: var(--color-orange-accent);
+  font-weight: 600;
+}
+
+.etaHighlight {
+  color: var(--color-orange-accent);
+}
+
+.statusUpcoming {
+  color: var(--color-on-surface-variant);
+}
+
+.emptyTimeline {
+  padding: var(--spacing-lg);
+  text-align: center;
+  color: var(--color-on-surface-variant);
+}
+
+@keyframes ping {
+  0% { transform: scale(1); opacity: 1; }
+  75%, 100% { transform: scale(2.2); opacity: 0; }
+}

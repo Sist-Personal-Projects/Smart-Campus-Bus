@@ -1,0 +1,453 @@
+.main {
+  padding: 20px 0 40px;
+  background-color: var(--color-background);
+  min-height: 80vh;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding: var(--spacing-xl) 0 var(--spacing-3xl);
+  }
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .pageHeader {
+    margin-bottom: var(--spacing-xl);
+  }
+}
+
+.pageTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .pageTitle {
+    font-size: var(--font-headline-lg-size);
+  }
+}
+
+.pageSub {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  margin: 4px 0 0;
+}
+
+@media (min-width: 640px) {
+  .pageSub {
+    font-size: var(--font-body-md-size);
+  }
+}
+
+.headerBadge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+}
+
+.liveDot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: var(--color-status-available);
+  animation: pulse 1.5s infinite;
+}
+
+/* ── Route Switcher Tabs ── */
+.tabsContainer {
+  display: flex;
+  overflow-x: auto;
+  gap: 10px;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  -webkit-overflow-scrolling: touch;
+  scroll-snap-type: x mandatory;
+}
+
+@media (min-width: 840px) {
+  .tabsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    overflow-x: visible;
+    gap: var(--spacing-md);
+    margin-bottom: var(--spacing-xl);
+  }
+}
+
+.tabBtn {
+  background-color: var(--color-surface-container-lowest);
+  border: 2px solid var(--color-outline-variant);
+  border-radius: var(--radius-lg);
+  padding: 12px 14px;
+  text-align: left;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+  min-width: 220px;
+  scroll-snap-align: start;
+}
+
+@media (min-width: 840px) {
+  .tabBtn {
+    min-width: auto;
+  }
+}
+
+.tabBtn:hover {
+  border-color: var(--color-primary-blue);
+  transform: translateY(-2px);
+}
+
+.activeTab {
+  border-color: var(--color-primary-blue);
+  background-color: var(--color-surface-container-low);
+  box-shadow: 0 4px 16px rgba(46, 116, 181, 0.15);
+}
+
+.tabBadge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-primary-blue);
+}
+
+.tabTitle {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.tabSub {
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+}
+
+/* ── Overview Card ── */
+.overviewCard {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  margin-bottom: 24px;
+  box-shadow: var(--shadow-elevated);
+}
+
+@media (min-width: 768px) {
+  .overviewCard {
+    padding: var(--spacing-xl);
+    margin-bottom: var(--spacing-2xl);
+  }
+}
+
+.overviewHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 14px;
+  flex-wrap: wrap;
+}
+
+.overviewTag {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-primary-blue);
+  letter-spacing: 0.05em;
+}
+
+.overviewTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 4px 0 6px;
+}
+
+@media (min-width: 640px) {
+  .overviewTitle {
+    font-size: var(--font-headline-md-size);
+  }
+}
+
+.endpoints {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  flex-wrap: wrap;
+}
+
+.arrow {
+  color: var(--color-orange-accent);
+  font-weight: 700;
+}
+
+.quickInfoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(110px, 1fr));
+  gap: 8px;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .quickInfoGrid {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    width: auto;
+  }
+}
+
+.infoBox {
+  background-color: var(--color-surface-container-low);
+  padding: 8px 12px;
+  border-radius: var(--radius-default);
+  display: flex;
+  flex-direction: column;
+}
+
+.infoLabel {
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-outline);
+}
+
+.infoVal {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-top: 2px;
+}
+
+.activeBusesRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid var(--color-outline-variant);
+  padding-top: 12px;
+  margin-top: 14px;
+  flex-wrap: wrap;
+}
+
+.activeBusLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-on-surface-variant);
+}
+
+.busChips {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.busChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--color-primary-fixed);
+  color: var(--color-on-primary-fixed);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  font-size: 12px;
+  text-decoration: none;
+  transition: all var(--transition-fast);
+}
+
+.busChip:hover {
+  background-color: #bdd6fc;
+}
+
+.chipNumber {
+  font-weight: 700;
+}
+
+.chipStatus {
+  font-size: 11px;
+}
+
+.chipArrow {
+  font-weight: 700;
+  color: var(--color-primary-blue);
+}
+
+/* ── Timetable Table ── */
+.timetableSection {
+  margin-bottom: 24px;
+}
+
+@media (min-width: 768px) {
+  .timetableSection {
+    margin-bottom: var(--spacing-2xl);
+  }
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.sectionHeading {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .sectionHeading {
+    font-size: var(--font-headline-sm-size);
+  }
+}
+
+.sectionSub {
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+  margin: 2px 0 0;
+}
+
+.timezoneLabel {
+  font-size: 11px;
+  color: var(--color-outline);
+  font-family: monospace;
+}
+
+.timetableWrapper {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  overflow-x: auto;
+  box-shadow: var(--shadow-elevated);
+  -webkit-overflow-scrolling: touch;
+  max-width: 100%;
+}
+
+.timetableTable {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13px;
+  min-width: 580px;
+}
+
+.thTrip {
+  background-color: var(--color-surface-container-low);
+  padding: 12px 14px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--color-outline-variant);
+  position: sticky;
+  left: 0;
+  z-index: 1;
+}
+
+.thStop {
+  background-color: var(--color-surface-container-low);
+  padding: 12px 14px;
+  text-align: center;
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.thStopOrder {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: var(--color-outline);
+}
+
+.thStopName {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.thStatus {
+  background-color: var(--color-surface-container-low);
+  padding: 12px 14px;
+  text-align: right;
+  font-size: 12px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.timeRow td {
+  padding: 12px 14px;
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.liveRow {
+  background-color: rgba(46, 116, 181, 0.05);
+}
+
+.tdTrip {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  position: sticky;
+  left: 0;
+  background-color: inherit;
+  z-index: 1;
+}
+
+.livePill {
+  background-color: var(--color-status-available);
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: var(--radius-full);
+}
+
+.tdTime {
+  text-align: center;
+  font-family: monospace;
+  font-size: 13px;
+}
+
+.tdStatus {
+  text-align: right;
+}
+
+.mapSection {
+  margin-top: 20px;
+}
+
+@media (min-width: 768px) {
+  .mapSection {
+    margin-top: var(--spacing-xl);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}

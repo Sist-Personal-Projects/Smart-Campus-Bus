@@ -1,0 +1,801 @@
+.main {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+/* ── Hero Section ── */
+.heroSection {
+  background: linear-gradient(180deg, #173a5e 0%, #102a46 100%);
+  color: #ffffff;
+  padding: 36px 0 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .heroSection {
+    padding: var(--spacing-3xl) 0 var(--spacing-3xl);
+  }
+}
+
+.heroContent {
+  max-width: 860px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 4px;
+}
+
+.heroTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background-color: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  font-size: 11px;
+  font-weight: 600;
+  color: #d2e4ff;
+  margin-bottom: 16px;
+}
+
+.pulseDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-status-available);
+  box-shadow: 0 0 8px var(--color-status-available);
+  animation: pulse 1.5s infinite;
+}
+
+.heroTitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+@media (min-width: 640px) {
+  .heroTitle {
+    font-size: clamp(30px, 4.5vw, 44px);
+    line-height: 1.15;
+  }
+}
+
+.titleHighlight {
+  color: var(--color-orange-accent);
+}
+
+.heroDesc {
+  font-size: 14px;
+  color: #cfdaf2;
+  line-height: 1.45;
+  margin-bottom: 20px;
+  max-width: 640px;
+}
+
+@media (min-width: 640px) {
+  .heroDesc {
+    font-size: clamp(15px, 2vw, 18px);
+    line-height: 1.5;
+    margin-bottom: var(--spacing-xl);
+  }
+}
+
+.searchWrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 14px;
+}
+
+.quickPills {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  max-width: 100%;
+}
+
+.quickLabel {
+  color: rgba(255, 255, 255, 0.7);
+  font-weight: 600;
+}
+
+.quickPill {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  font-size: 11px;
+  transition: all var(--transition-fast);
+}
+
+.quickPill:hover {
+  background-color: rgba(255, 255, 255, 0.25);
+  color: #ffffff;
+}
+
+/* ── Section Common ── */
+.sectionHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .sectionHeader {
+    align-items: flex-end;
+    margin-bottom: var(--spacing-xl);
+  }
+}
+
+.sectionTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .sectionTitle {
+    font-size: var(--font-headline-lg-size);
+  }
+}
+
+.sectionSub {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  margin: 4px 0 0;
+}
+
+@media (min-width: 640px) {
+  .sectionSub {
+    font-size: var(--font-body-md-size);
+  }
+}
+
+/* ── Fleet Snapshot ── */
+.fleetSection {
+  padding: 28px 0;
+  background-color: var(--color-background);
+}
+
+@media (min-width: 768px) {
+  .fleetSection {
+    padding: var(--spacing-3xl) 0;
+  }
+}
+
+.busGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 580px) {
+  .busGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+}
+
+@media (min-width: 960px) {
+  .busGrid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: var(--spacing-lg);
+  }
+}
+
+.busCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-elevated);
+}
+
+.outOfServiceCard {
+  opacity: 0.75;
+}
+
+.busCardHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.busIdWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.busNumber {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.plateNumber {
+  font-family: monospace;
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+}
+
+.speedBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-primary-blue);
+  background-color: var(--color-primary-fixed);
+  padding: 2px 8px;
+  border-radius: var(--radius-default);
+}
+
+.busRouteRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 13px;
+  color: var(--color-on-surface);
+  font-weight: 500;
+}
+
+.occupancyWrap {
+  margin: 6px 0;
+}
+
+.busCardFooter {
+  margin-top: auto;
+  padding-top: 10px;
+}
+
+.trackBtnLink {
+  text-decoration: none;
+  width: 100%;
+}
+
+.outOfServiceText {
+  font-size: 11px;
+  color: var(--color-outline);
+  text-align: center;
+  display: block;
+}
+
+/* ── Nearby (Buses Around You) Section ── */
+.nearbySection {
+  padding: 28px 0 32px;
+  background-color: var(--color-surface-container-low);
+}
+
+@media (min-width: 768px) {
+  .nearbySection {
+    padding: var(--spacing-2xl) 0 var(--spacing-3xl);
+  }
+}
+
+/* ── Routes Section ── */
+.routesSection {
+  padding: 28px 0;
+  background-color: var(--color-background);
+}
+
+@media (min-width: 768px) {
+  .routesSection {
+    padding: var(--spacing-3xl) 0;
+  }
+}
+
+.routesGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 680px) {
+  .routesGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-md);
+  }
+}
+
+@media (min-width: 1080px) {
+  .routesGrid {
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: var(--spacing-lg);
+  }
+}
+
+.routeCard {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-elevated);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+@media (min-width: 768px) {
+  .routeCard {
+    padding: var(--spacing-lg);
+  }
+}
+
+.routeCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.routeTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-sm);
+}
+
+.routeBadge {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--color-primary-blue);
+  background-color: var(--color-primary-fixed);
+  padding: 2px 8px;
+  border-radius: var(--radius-default);
+}
+
+.routeNameHeading {
+  font-size: 17px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin-bottom: 4px;
+}
+
+.routeEndpoints {
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+  margin-bottom: var(--spacing-md);
+}
+
+.routeEndpoints span {
+  color: var(--color-orange-accent);
+  margin: 0 4px;
+}
+
+.routeDetailsList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  background-color: var(--color-surface-container-low);
+  padding: 12px;
+  border-radius: var(--radius-md);
+  margin-bottom: var(--spacing-md);
+}
+
+.routeDetailItem {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 12px;
+}
+
+.detailLabel {
+  color: var(--color-on-surface-variant);
+}
+
+.detailVal {
+  color: var(--color-on-surface);
+  font-weight: 600;
+}
+
+.routeActions {
+  margin-top: auto;
+}
+
+.routeLinkBtn {
+  text-decoration: none;
+  width: 100%;
+}
+
+/* ── Tech Section ── */
+.techSection {
+  padding: 28px 0;
+  background-color: var(--color-surface-container-low);
+  border-top: 1px solid var(--color-outline-variant);
+}
+
+@media (min-width: 768px) {
+  .techSection {
+    padding: var(--spacing-3xl) 0 var(--spacing-3xl);
+  }
+}
+
+.techHeader {
+  text-align: center;
+  max-width: 680px;
+  margin: 0 auto 20px;
+}
+
+@media (min-width: 768px) {
+  .techHeader {
+    margin: 0 auto var(--spacing-2xl);
+  }
+}
+
+.techSuper {
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary-blue);
+  margin-bottom: var(--spacing-xs);
+  display: block;
+}
+
+.techTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin-bottom: var(--spacing-xs);
+}
+
+@media (min-width: 640px) {
+  .techTitle {
+    font-size: var(--font-headline-lg-size);
+  }
+}
+
+.techSub {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+}
+
+.techGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+}
+
+@media (min-width: 640px) {
+  .techGrid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: var(--spacing-lg);
+  }
+}
+
+.techCard {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 18px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-elevated);
+}
+
+@media (min-width: 768px) {
+  .techCard {
+    padding: var(--spacing-xl);
+  }
+}
+
+.techIcon {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.techCardTitle {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin-bottom: 6px;
+}
+
+.techCardDesc {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.45;
+  margin: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+/* ── Emergency Status Section ── */
+.emergencySection {
+  width: 100%;
+  padding: 16px 0 0;
+  animation: fadeInDown var(--transition-fast) ease forwards;
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.emergencyCardActive {
+  background: linear-gradient(135deg, #991b1b 0%, #7f1d1d 100%);
+  color: #ffffff;
+  border: 2px solid #ef4444;
+  border-radius: var(--radius-lg);
+  padding: 20px 24px;
+  box-shadow: 0 8px 28px rgba(239, 68, 68, 0.45);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: emergencyCardPulse 1.6s infinite alternate;
+}
+
+@keyframes emergencyCardPulse {
+  0% {
+    box-shadow: 0 4px 16px rgba(239, 68, 68, 0.35);
+    border-color: #ef4444;
+  }
+  100% {
+    box-shadow: 0 8px 32px rgba(239, 68, 68, 0.65);
+    border-color: #fca5a5;
+  }
+}
+
+[data-theme="dark"] .emergencyCardActive {
+  background: linear-gradient(135deg, #7f1d1d 0%, #450a0a 100%);
+  border-color: #f87171;
+}
+
+.emergencyCardResolved {
+  background: linear-gradient(135deg, #f0fdf4 0%, #dcfce7 100%);
+  color: #14532d;
+  border: 2px solid #22c55e;
+  border-radius: var(--radius-lg);
+  padding: 18px 24px;
+  box-shadow: 0 4px 18px rgba(34, 197, 94, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: all var(--transition-normal);
+}
+
+[data-theme="dark"] .emergencyCardResolved {
+  background: linear-gradient(135deg, rgba(22, 101, 52, 0.45) 0%, rgba(20, 83, 45, 0.55) 100%);
+  color: #dcfce7;
+  border-color: #4ade80;
+}
+
+.emergencyCardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.emergencyHeadingGroup {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.emergencyIconLarge {
+  font-size: 32px;
+  line-height: 1;
+  flex-shrink: 0;
+  animation: iconBounce 1s infinite alternate;
+}
+
+@keyframes iconBounce {
+  0% { transform: scale(1); }
+  100% { transform: scale(1.15); }
+}
+
+.resolvedIconLarge {
+  font-size: 28px;
+  line-height: 1;
+  flex-shrink: 0;
+}
+
+.emergencyBadgeRow {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.emergencyTagBadge {
+  background-color: #ef4444;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.resolvedTagBadge {
+  background-color: #22c55e;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.emergencyHardwareBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #fca5a5;
+  background-color: rgba(0, 0, 0, 0.25);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+[data-theme="dark"] .emergencyHardwareBadge {
+  color: #fed7d7;
+}
+
+.resolvedHardwareBadge {
+  font-size: 11px;
+  font-weight: 600;
+  color: #15803d;
+  background-color: rgba(34, 197, 94, 0.15);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+}
+
+[data-theme="dark"] .resolvedHardwareBadge {
+  color: #86efac;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.emergencyTitle {
+  font-size: 18px;
+  font-weight: 800;
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+}
+
+@media (min-width: 640px) {
+  .emergencyTitle {
+    font-size: 20px;
+  }
+}
+
+.emergencyDesc {
+  font-size: 14px;
+  margin: 0;
+  line-height: 1.45;
+  opacity: 0.95;
+}
+
+.emergencyMetaRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background-color: rgba(0, 0, 0, 0.2);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.resolvedMetaRow {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  padding: 10px 14px;
+  background-color: rgba(34, 197, 94, 0.08);
+  border-radius: var(--radius-md);
+  border: 1px solid rgba(34, 197, 94, 0.25);
+}
+
+.emergencyMetaItem {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+
+.emergencyMetaLabel {
+  opacity: 0.75;
+  font-weight: 500;
+}
+
+.emergencyMetaVal {
+  font-weight: 700;
+}
+
+.emergencyActions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.emergencyPrimaryBtn {
+  background-color: #ffffff;
+  color: #b91c1c;
+  font-weight: 700;
+  font-size: 13px;
+  padding: 8px 16px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all var(--transition-fast);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.emergencyPrimaryBtn:hover {
+  background-color: #fef2f2;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+}
+
+.emergencySecondaryBtn {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  font-weight: 600;
+  font-size: 13px;
+  padding: 8px 14px;
+  border-radius: var(--radius-md);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  transition: all var(--transition-fast);
+}
+
+.emergencySecondaryBtn:hover {
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #ffffff;
+}
+
+.resolvedDismissBtn {
+  background-color: transparent;
+  color: inherit;
+  border: 1px solid currentColor;
+  opacity: 0.75;
+  font-weight: 600;
+  font-size: 12px;
+  padding: 6px 12px;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.resolvedDismissBtn:hover {
+  opacity: 1;
+  background-color: rgba(34, 197, 94, 0.15);
+}
+
+.panicBusCardHighlight {
+  border: 2px solid #ef4444 !important;
+  box-shadow: 0 0 16px 2px rgba(239, 68, 68, 0.4) !important;
+}

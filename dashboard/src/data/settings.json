@@ -1,0 +1,11 @@
+{
+  "appName": "Smart Campus Bus v2",
+  "lowThreshold": 35,
+  "moderateThreshold": 60,
+  "highThreshold": 85,
+  "gpsUpdateIntervalSec": 5,
+  "fpgaSyncTimeoutMs": 250,
+  "enableMockSimulators": true,
+  "alertEmail": "transport-ops@example.invalid",
+  "updatedAt": "2026-08-15T15:06:07.378Z"
+}

@@ -1,0 +1,230 @@
+.main {
+  padding: 16px 0 36px;
+  background-color: var(--color-background);
+  min-height: 80vh;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding: var(--spacing-xl) 0 var(--spacing-3xl);
+  }
+}
+
+.loadingContainer {
+  min-height: 60vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ── Top Bar ── */
+.topBar {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+@media (min-width: 640px) {
+  .topBar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: var(--spacing-lg);
+  }
+}
+
+.busSelector {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.selectorLabel {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-on-surface-variant);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.selectorTabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: nowrap;
+}
+
+.tabBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  background-color: var(--color-surface-container-lowest);
+  border: 1.5px solid var(--color-outline-variant);
+  padding: 6px 12px;
+  border-radius: var(--radius-full);
+  text-decoration: none;
+  color: var(--color-on-surface);
+  font-size: 13px;
+  white-space: nowrap;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+.tabBtn:hover {
+  background-color: var(--color-surface-container-low);
+  border-color: var(--color-primary-blue);
+}
+
+.activeTab {
+  background-color: var(--color-primary-blue);
+  color: #ffffff;
+  border-color: var(--color-primary-blue);
+  box-shadow: 0 2px 8px rgba(46, 116, 181, 0.3);
+}
+
+.tabBus {
+  font-weight: 700;
+}
+
+.tabStatus {
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.liveBeacon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--color-status-available);
+  background-color: var(--color-status-available-bg);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+  align-self: flex-start;
+}
+
+@media (min-width: 640px) {
+  .liveBeacon {
+    align-self: center;
+    font-size: 12px;
+  }
+}
+
+.beaconDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-status-available);
+  box-shadow: 0 0 6px var(--color-status-available);
+  animation: pulse 1.5s infinite;
+}
+
+/* ── Split Grid Layout ── */
+.trackingGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+@media (min-width: 980px) {
+  .trackingGrid {
+    display: grid;
+    grid-template-columns: 390px 1fr;
+    gap: var(--spacing-lg);
+    align-items: start;
+  }
+}
+
+@media (min-width: 1160px) {
+  .trackingGrid {
+    grid-template-columns: 430px 1fr;
+  }
+}
+
+.sideCol {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+}
+
+@media (min-width: 980px) {
+  .sideCol {
+    gap: var(--spacing-lg);
+  }
+}
+
+.mapCol {
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  box-shadow: var(--shadow-elevated);
+}
+
+@media (min-width: 980px) {
+  .mapCol {
+    position: sticky;
+    top: calc(var(--header-height) + 16px);
+  }
+}
+
+.alertSection {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-sm);
+}
+
+.sectionHeading {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-on-surface-variant);
+  margin: 0;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+.panicActiveBeacon {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  font-weight: 700;
+  color: #b91c1c;
+  background-color: #fee2e2;
+  border: 1px solid #ef4444;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  animation: beaconPanicPulse 1.2s infinite alternate;
+}
+
+@keyframes beaconPanicPulse {
+  0% { box-shadow: 0 0 0 0 rgba(239, 68, 68, 0.4); }
+  100% { box-shadow: 0 0 10px 2px rgba(239, 68, 68, 0.6); }
+}
+
+.offlineNotice {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+  opacity: 0.85;
+}

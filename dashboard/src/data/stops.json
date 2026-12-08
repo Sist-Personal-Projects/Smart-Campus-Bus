@@ -1,0 +1,112 @@
+[
+  {
+    "id": "stop-02",
+    "name": "Admin Block",
+    "lat": 12.972,
+    "lng": 77.5955,
+    "order": 2,
+    "routeIds": [
+      "route-01",
+      "route-02"
+    ]
+  },
+  {
+    "id": "stop-03",
+    "name": "Science Building",
+    "lat": 12.9735,
+    "lng": 77.5965,
+    "order": 3,
+    "routeIds": [
+      "route-01",
+      "route-02",
+      "route-03"
+    ]
+  },
+  {
+    "id": "stop-04",
+    "name": "Cafeteria",
+    "lat": 12.9745,
+    "lng": 77.5975,
+    "order": 4,
+    "routeIds": [
+      "route-01",
+      "route-02"
+    ]
+  },
+  {
+    "id": "stop-05",
+    "name": "Sports Complex",
+    "lat": 12.9755,
+    "lng": 77.5985,
+    "order": 5,
+    "routeIds": [
+      "route-01",
+      "route-04",
+      "route-05"
+    ]
+  },
+  {
+    "id": "stop-06",
+    "name": "Library Circle",
+    "lat": 12.976,
+    "lng": 77.599,
+    "order": 6,
+    "routeIds": [
+      "route-01",
+      "route-04"
+    ]
+  },
+  {
+    "id": "stop-07",
+    "name": "South Gate",
+    "lat": 12.968,
+    "lng": 77.591,
+    "order": 1,
+    "routeIds": [
+      "route-03"
+    ]
+  },
+  {
+    "id": "stop-08",
+    "name": "Medical Centre",
+    "lat": 12.977,
+    "lng": 77.6,
+    "order": 3,
+    "routeIds": [
+      "route-02",
+      "route-03",
+      "route-04"
+    ]
+  },
+  {
+    "id": "stop-09",
+    "name": "Engineering Block",
+    "lat": 12.979,
+    "lng": 77.6015,
+    "order": 4,
+    "routeIds": [
+      "route-02",
+      "route-03",
+      "route-05"
+    ]
+  },
+  {
+    "id": "stop-10",
+    "name": "Girls Hostel",
+    "lat": 12.974,
+    "lng": 77.595,
+    "order": 3,
+    "routeIds": [
+      "route-04",
+      "route-05"
+    ]
+  },
+  {
+    "id": "stop-11",
+    "name": "ern",
+    "lat": 13.18936,
+    "lng": 80.31114,
+    "order": 11,
+    "routeIds": []
+  }
+]

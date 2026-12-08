@@ -1,0 +1,184 @@
+.topbar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: var(--sidebar-width);
+  height: var(--admin-topbar-height);
+  background-color: var(--color-surface-container-lowest);
+  border-bottom: 1px solid var(--color-outline-variant);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--spacing-lg);
+  z-index: var(--z-sticky);
+  transition: left var(--transition-base);
+}
+
+.collapsed {
+  left: var(--sidebar-collapsed-width);
+}
+
+@media (max-width: 768px) {
+  .topbar {
+    left: 0;
+    padding: 0 var(--spacing-md);
+  }
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.toggleBtn {
+  background: transparent;
+  border: none;
+  color: var(--color-on-surface);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border-radius: var(--radius-default);
+}
+
+.toggleBtn:hover {
+  background-color: var(--color-surface-container-low);
+}
+
+.liveClock {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: monospace;
+  font-size: 13px;
+  color: var(--color-on-surface);
+  background-color: var(--color-surface-container-low);
+  padding: 4px 10px;
+  border-radius: var(--radius-default);
+}
+
+.clockDot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-status-available);
+  animation: pulse 1.5s infinite;
+}
+
+.fleetBadge {
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+  display: none;
+}
+
+@media (min-width: 640px) {
+  .fleetBadge {
+    display: block;
+  }
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-md);
+}
+
+.profileWrapper {
+  position: relative;
+}
+
+.profileBtn {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  background: transparent;
+  border: 1px solid var(--color-outline-variant);
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+  color: var(--color-on-surface);
+}
+
+.profileBtn:hover {
+  background-color: var(--color-surface-container-low);
+}
+
+.avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: var(--color-primary-blue);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 12px;
+}
+
+.adminName {
+  font-size: var(--font-body-sm-size);
+  font-weight: 600;
+}
+
+.profileMenu {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-modal);
+  min-width: 200px;
+  padding: var(--spacing-sm);
+  z-index: var(--z-dropdown);
+  animation: fadeInDown var(--transition-fast) ease forwards;
+}
+
+.menuHeader {
+  padding: var(--spacing-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.menuRole {
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+}
+
+.menuDivider {
+  height: 1px;
+  background-color: var(--color-outline-variant);
+  margin: var(--spacing-xs) 0;
+}
+
+.logoutItem {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: 8px;
+  border: none;
+  background: transparent;
+  color: var(--color-error);
+  font-size: var(--font-body-sm-size);
+  font-weight: 600;
+  cursor: pointer;
+  border-radius: var(--radius-default);
+}
+
+.logoutItem:hover {
+  background-color: var(--color-error-container);
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.4; }
+}
+
+@keyframes fadeInDown {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}

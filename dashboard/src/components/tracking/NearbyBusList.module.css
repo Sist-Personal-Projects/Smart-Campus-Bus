@@ -1,0 +1,230 @@
+.container {
+  margin-top: 20px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.title {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .title {
+    font-size: 20px;
+  }
+}
+
+.titleWrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.customLocationTag {
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--color-orange-accent);
+  background-color: rgba(242, 140, 24, 0.12);
+  border: 1px solid rgba(242, 140, 24, 0.35);
+  padding: 2px 8px;
+  border-radius: var(--radius-full);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+
+/* ── Grid ── */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 12px;
+}
+
+@media (min-width: 580px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 14px;
+  }
+}
+
+@media (min-width: 960px) {
+  .grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+}
+
+/* ── Bus Card ── */
+.busCard {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  box-shadow: var(--shadow-elevated);
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+@media (min-width: 768px) {
+  .busCard {
+    padding: 16px;
+  }
+}
+
+.busCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* Card internals */
+.cardTop {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+}
+
+.busIdGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.busNumber {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+}
+
+.vehicleNumber {
+  font-family: monospace;
+  font-size: 11px;
+  color: var(--color-on-surface-variant);
+}
+
+.distanceBadge {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--color-primary-blue);
+  background-color: var(--color-primary-fixed);
+  padding: 3px 8px;
+  border-radius: var(--radius-default);
+  white-space: nowrap;
+}
+
+.routeRow {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: var(--color-on-surface);
+  font-weight: 500;
+}
+
+.routeIcon {
+  flex-shrink: 0;
+}
+
+.routeName {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.direction {
+  color: var(--color-on-surface-variant);
+  font-weight: 400;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.updatedRow {
+  font-size: 11px;
+  color: var(--color-outline);
+}
+
+.updatedLabel {
+  /* intentionally empty — styled by parent font settings */
+}
+
+.actionRow {
+  margin-top: auto;
+  padding-top: 4px;
+}
+
+.trackLink {
+  text-decoration: none;
+  width: 100%;
+}
+
+/* ── Empty State ── */
+.emptyState {
+  text-align: center;
+  padding: 32px 16px;
+  background-color: var(--color-surface-container-low);
+  border-radius: var(--radius-lg);
+  border: 1px dashed var(--color-outline-variant);
+}
+
+.emptyIcon {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.emptyText {
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  margin-bottom: 6px;
+}
+
+.emptyHint {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  max-width: 380px;
+  margin: 0 auto;
+  line-height: 1.45;
+}
+
+/* ── Skeleton Loading ── */
+.skeletonCard {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.skeletonLine {
+  height: 14px;
+  border-radius: var(--radius-sm);
+  background: linear-gradient(
+    90deg,
+    var(--color-surface-container-low) 25%,
+    var(--color-surface-container) 50%,
+    var(--color-surface-container-low) 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.4s ease-in-out infinite;
+}
+
+@keyframes shimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
+}

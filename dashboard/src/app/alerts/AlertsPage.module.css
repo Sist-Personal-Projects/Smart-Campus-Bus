@@ -1,0 +1,126 @@
+.main {
+  padding: 18px 0 36px;
+  background-color: var(--color-background);
+  min-height: 80vh;
+  width: 100%;
+}
+
+@media (min-width: 768px) {
+  .main {
+    padding: var(--spacing-xl) 0 var(--spacing-3xl);
+  }
+}
+
+.pageHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 18px;
+  flex-wrap: wrap;
+}
+
+@media (min-width: 768px) {
+  .pageHeader {
+    margin-bottom: var(--spacing-xl);
+  }
+}
+
+.pageTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .pageTitle {
+    font-size: var(--font-headline-lg-size);
+  }
+}
+
+.pageSub {
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  margin: 4px 0 0;
+}
+
+@media (min-width: 640px) {
+  .pageSub {
+    font-size: var(--font-body-md-size);
+  }
+}
+
+.hotlineCard {
+  background-color: var(--color-surface-container-lowest);
+  border: 1px solid var(--color-outline-variant);
+  padding: 8px 12px;
+  border-radius: var(--radius-default);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: var(--shadow-elevated);
+}
+
+.hotlineIcon {
+  font-size: 18px;
+}
+
+.hotlineNum {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--color-primary-blue);
+  font-family: monospace;
+}
+
+.toolbar {
+  margin-bottom: 18px;
+  border-bottom: 1px solid var(--color-outline-variant);
+  padding-bottom: 10px;
+}
+
+.tabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: transparent;
+  border: 1px solid var(--color-outline-variant);
+  color: var(--color-on-surface);
+  padding: 6px 12px;
+  border-radius: var(--radius-default);
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all var(--transition-fast);
+}
+
+.tab:hover {
+  background-color: var(--color-surface-container-low);
+}
+
+.activeTab {
+  background-color: var(--color-primary-blue);
+  color: #ffffff;
+  border-color: var(--color-primary-blue);
+}
+
+.alertsGrid {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  max-width: 860px;
+}
+
+.emptyCard {
+  background-color: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  padding: 32px 16px;
+  text-align: center;
+  color: var(--color-on-surface-variant);
+}

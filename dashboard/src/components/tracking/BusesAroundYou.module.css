@@ -1,0 +1,233 @@
+/* ═══════════════════════════════════════════════
+   BusesAroundYou — Orchestrator Component Styles
+   ═══════════════════════════════════════════════ */
+
+/* ── Idle State: CTA Button ── */
+.idleContainer {
+  text-align: center;
+}
+
+.idleContent {
+  max-width: 480px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+.idleIcon {
+  font-size: 42px;
+  margin-bottom: 4px;
+}
+
+.idleTitle {
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .idleTitle {
+    font-size: 26px;
+  }
+}
+
+.idleDesc {
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+  max-width: 400px;
+  margin: 0;
+}
+
+@media (min-width: 640px) {
+  .idleDesc {
+    font-size: 15px;
+  }
+}
+
+.idlePrivacy {
+  font-size: 11px;
+  color: var(--color-outline);
+  margin-top: 8px;
+}
+
+/* ── Requesting / Detecting / Error States ── */
+.stateContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 320px;
+}
+
+.stateContent {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 400px;
+}
+
+.stateTitle {
+  font-size: 18px;
+  font-weight: 700;
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+.stateDesc {
+  font-size: 14px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.5;
+  margin: 0;
+}
+
+/* Spinner */
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 3px solid var(--color-surface-container-high);
+  border-top-color: var(--color-primary-blue);
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Error content */
+.errorContent {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  max-width: 440px;
+  padding: 32px 16px;
+}
+
+.errorIcon {
+  font-size: 40px;
+}
+
+.browserInstructions {
+  text-align: left;
+  background-color: var(--color-surface-container-low);
+  border: 1px solid var(--color-outline-variant);
+  border-radius: var(--radius-md);
+  padding: 14px 18px;
+  font-size: 13px;
+  color: var(--color-on-surface-variant);
+  line-height: 1.6;
+  width: 100%;
+}
+
+.browserInstructions strong {
+  display: block;
+  margin-bottom: 6px;
+  color: var(--color-on-surface);
+}
+
+.browserInstructions ol {
+  padding-left: 18px;
+  list-style: decimal;
+}
+
+.browserInstructions li {
+  margin-bottom: 4px;
+}
+
+/* ── Located State ── */
+.locatedContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* Banners */
+.warningBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: rgba(245, 158, 11, 0.1);
+  border: 1px solid rgba(245, 158, 11, 0.3);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: var(--color-on-surface);
+  line-height: 1.45;
+}
+
+.warningBanner strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.warningBanner p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+}
+
+.warningIcon {
+  font-size: 18px;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.errorBanner {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  background-color: rgba(239, 68, 68, 0.08);
+  border: 1px solid rgba(239, 68, 68, 0.25);
+  border-radius: var(--radius-md);
+  padding: 12px 16px;
+  margin-bottom: 14px;
+  font-size: 13px;
+  color: var(--color-on-surface);
+  line-height: 1.45;
+}
+
+.errorBanner strong {
+  display: block;
+  margin-bottom: 2px;
+}
+
+.errorBanner p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--color-on-surface-variant);
+}
+
+/* ── Dev Simulator Toggle ── */
+.devToggle {
+  margin-top: 14px;
+  padding: 10px 14px;
+  background-color: rgba(245, 158, 11, 0.08);
+  border: 1px dashed var(--color-status-moderate);
+  border-radius: var(--radius-md);
+  text-align: center;
+}
+
+.devLabel {
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-on-surface);
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.devLabel input[type="checkbox"] {
+  min-height: auto;
+  width: 16px;
+  height: 16px;
+  accent-color: var(--color-primary-blue);
+}

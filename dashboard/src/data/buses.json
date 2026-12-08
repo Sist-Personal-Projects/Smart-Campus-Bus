@@ -1,0 +1,23 @@
+[
+  {
+    "id": "bus-01",
+    "busNumber": "999",
+    "vehicleNumber": "KA-01-EA-1000",
+    "capacity": 50,
+    "status": "active",
+    "routeId": "route-01",
+    "position": {
+      "lat": 12.873526333333333,
+      "lng": 80.22080433333333
+    },
+    "speed": 2.8,
+    "heading": 9,
+    "passengerCount": 0,
+    "occupancyPercentage": 0,
+    "lastUpdated": "2026-11-05T04:30:18.904Z",
+    "panic": false,
+    "panicDeviceOnline": true,
+    "panicLastUpdated": "2026-11-05T04:30:13.701Z",
+    "panicLastChecked": "2026-11-05T04:30:18.904Z"
+  }
+]

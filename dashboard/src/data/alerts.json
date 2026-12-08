@@ -1,0 +1,46 @@
+[
+  {
+    "id": "alert-panic-bus-01",
+    "createdAt": "2026-09-27T03:23:43.638Z",
+    "isActive": false,
+    "title": "🚨 EMERGENCY: Bus 999 Panic Button Activated",
+    "message": "Hardware emergency panic switch triggered on Bus 999 (CB-01). Immediate campus security and dispatch attention required.",
+    "priority": "critical",
+    "busId": "bus-01",
+    "routeId": "route-01",
+    "updatedAt": "2026-11-05T04:24:30.594Z"
+  },
+  {
+    "id": "alert-01",
+    "title": "Bus CB-03 Running Late",
+    "message": "Bus CB-03 on the North Campus Express route is running approximately 10 minutes behind schedule due to traffic.",
+    "priority": "warning",
+    "busId": "bus-03",
+    "routeId": "route-02",
+    "createdAt": "2026-08-15T08:15:00Z",
+    "expiresAt": "2026-08-15T10:00:00Z",
+    "isActive": true
+  },
+  {
+    "id": "alert-02",
+    "title": "Bus CB-05 Out of Service",
+    "message": "Bus CB-05 has been taken out of service for scheduled maintenance. Expected back in operation tomorrow.",
+    "priority": "informational",
+    "busId": "bus-05",
+    "routeId": null,
+    "createdAt": "2026-08-15T07:00:00Z",
+    "expiresAt": "2026-08-16T07:00:00Z",
+    "isActive": true
+  },
+  {
+    "id": "alert-03",
+    "title": "Emergency: Road Closure Near South Gate",
+    "message": "The road near South Gate is temporarily closed due to a water main break. Buses on Route 2 are being rerouted via the Main Gate.",
+    "priority": "critical",
+    "busId": null,
+    "routeId": "route-02",
+    "createdAt": "2026-08-15T08:00:00Z",
+    "expiresAt": "2026-08-15T14:00:00Z",
+    "isActive": true
+  }
+]

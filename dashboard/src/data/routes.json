@@ -1,0 +1,84 @@
+[
+  {
+    "id": "route-01",
+    "name": "Route 1: Main Campus Loop",
+    "startPoint": "Main Gate",
+    "endPoint": "Library Circle",
+    "status": "active",
+    "totalStops": 1,
+    "estimatedDuration": "25 mins",
+    "operatingHours": "07:00 – 21:00",
+    "stopIds": [
+      "stop-11"
+    ],
+    "activeBusIds": []
+  },
+  {
+    "id": "route-02",
+    "name": "Route 2: Central Academic Line",
+    "startPoint": "Admin Block",
+    "endPoint": "Engineering Block",
+    "status": "active",
+    "totalStops": 5,
+    "estimatedDuration": "20 mins",
+    "operatingHours": "07:30 – 20:30",
+    "stopIds": [
+      "stop-02",
+      "stop-03",
+      "stop-04",
+      "stop-08",
+      "stop-09"
+    ],
+    "activeBusIds": []
+  },
+  {
+    "id": "route-03",
+    "name": "Route 3: North Campus Express",
+    "startPoint": "South Gate",
+    "endPoint": "Engineering Block",
+    "status": "active",
+    "totalStops": 4,
+    "estimatedDuration": "15 mins",
+    "operatingHours": "08:00 – 20:00",
+    "stopIds": [
+      "stop-07",
+      "stop-03",
+      "stop-08",
+      "stop-09"
+    ],
+    "activeBusIds": []
+  },
+  {
+    "id": "route-04",
+    "name": "Route 4: East Residence Corridor",
+    "startPoint": "Sports Complex",
+    "endPoint": "Girls Hostel",
+    "status": "active",
+    "totalStops": 4,
+    "estimatedDuration": "18 mins",
+    "operatingHours": "06:30 – 21:30",
+    "stopIds": [
+      "stop-05",
+      "stop-06",
+      "stop-08",
+      "stop-10"
+    ],
+    "activeBusIds": []
+  },
+  {
+    "id": "route-05",
+    "name": "Route 5: Hostel & Transit Shuttle",
+    "startPoint": "Main Gate",
+    "endPoint": "Girls Hostel",
+    "status": "active",
+    "totalStops": 3,
+    "estimatedDuration": "16 mins",
+    "operatingHours": "06:00 – 22:30",
+    "stopIds": [
+      "stop-05",
+      "stop-09",
+      "stop-10"
+    ],
+    "activeBusIds": []
+  }
+]

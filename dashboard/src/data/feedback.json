@@ -1,0 +1,35 @@
+[
+  {
+    "id": "fb-01",
+    "category": "Incorrect location",
+    "busId": "bus-03",
+    "routeId": "route-02",
+    "rating": 3,
+    "description": "GPS marker showed bus at South Gate but bus had already crossed Science building.",
+    "submittedBy": "demo@example.invalid",
+    "status": "In Review",
+    "createdAt": "2026-08-15T07:45:00Z"
+  },
+  {
+    "id": "fb-02",
+    "category": "General feedback",
+    "busId": null,
+    "routeId": "route-01",
+    "rating": 5,
+    "description": "Real-time occupancy info has saved me from waiting for crowded buses. Excellent app!",
+    "submittedBy": "demo@example.invalid",
+    "status": "Resolved",
+    "createdAt": "2026-08-14T16:20:00Z"
+  },
+  {
+    "id": "fb-03",
+    "category": "Incorrect occupancy status",
+    "busId": "bus-02",
+    "routeId": "route-01",
+    "rating": 4,
+    "description": "App showed High (80%) but there were at least 15 empty seats at Cafeteria stop.",
+    "submittedBy": "demo@example.invalid",
+    "status": "New",
+    "createdAt": "2026-08-15T08:10:00Z"
+  }
+]

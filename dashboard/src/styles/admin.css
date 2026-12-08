@@ -1,0 +1,128 @@
+/* ═══════════════════════════════════════════════
+   Smart Campus Bus — Admin-Specific Base Styles
+   ═══════════════════════════════════════════════ */
+
+/* ── Admin Layout Container ── */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-surface);
+}
+
+.admin-main {
+  flex: 1;
+  margin-left: var(--sidebar-width);
+  padding-top: var(--admin-topbar-height);
+  transition: margin-left var(--transition-base);
+}
+
+.admin-main--collapsed {
+  margin-left: var(--sidebar-collapsed-width);
+}
+
+.admin-content {
+  padding: var(--spacing-lg);
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+/* ── Admin Page Header ── */
+.admin-page-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: var(--spacing-lg);
+  flex-wrap: wrap;
+  gap: var(--spacing-md);
+}
+
+.admin-page-title {
+  font-size: var(--font-headline-lg-size);
+  font-weight: var(--font-headline-lg-weight);
+  line-height: var(--font-headline-lg-line-height);
+  color: var(--color-on-surface);
+  margin: 0;
+}
+
+.admin-page-subtitle {
+  font-size: var(--font-body-md-size);
+  color: var(--color-on-surface-variant);
+  margin: var(--spacing-xs) 0 0;
+}
+
+/* ── Stat Cards Grid ── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: var(--spacing-md);
+  margin-bottom: var(--spacing-lg);
+}
+
+/* ── Admin Data Tables ── */
+.admin-table-wrapper {
+  background: var(--color-surface-container-lowest);
+  border: var(--border-card);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: var(--font-body-sm-size);
+}
+
+.admin-table thead {
+  background: var(--color-surface-container-low);
+}
+
+.admin-table th {
+  font-family: var(--font-family);
+  font-size: var(--font-label-md-size);
+  font-weight: var(--font-label-md-weight);
+  letter-spacing: var(--font-label-md-letter-spacing);
+  text-transform: uppercase;
+  color: var(--color-on-surface-variant);
+  padding: var(--spacing-sm) var(--spacing-md);
+  text-align: left;
+  border: none;
+}
+
+.admin-table td {
+  padding: var(--spacing-sm) var(--spacing-md);
+  color: var(--color-on-surface);
+  border-bottom: 1px solid var(--color-outline-variant);
+}
+
+.admin-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+.admin-table tbody tr:hover {
+  background: var(--color-surface-container-low);
+}
+
+/* ── Mobile Admin ── */
+@media (max-width: 768px) {
+  .admin-main {
+    margin-left: 0;
+  }
+
+  .admin-content {
+    padding: var(--spacing-md);
+  }
+
+  .admin-page-title {
+    font-size: var(--font-headline-lg-mobile-size);
+  }
+
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .stats-grid {
+    grid-template-columns: 1fr;
+  }
+}

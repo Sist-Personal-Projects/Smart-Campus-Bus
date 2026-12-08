@@ -1,0 +1,96 @@
+.mapWrapper {
+  position: relative;
+  width: 100%;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: var(--border-card);
+  box-shadow: var(--shadow-elevated);
+  background-color: var(--color-surface-container);
+  max-width: 100%;
+}
+
+.mapContainer {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  z-index: 1;
+}
+
+@media (max-width: 640px) {
+  .mapContainer {
+    min-height: 300px;
+  }
+}
+
+.mapControls {
+  position: absolute;
+  bottom: 20px;
+  right: 12px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.controlBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-default);
+  background: #ffffff;
+  color: var(--color-deep-navy);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: all var(--transition-fast);
+}
+
+.controlBtn:active {
+  background: var(--color-surface-container-low);
+  transform: scale(0.95);
+}
+
+.radarBadge {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  z-index: 1000;
+  background-color: rgba(23, 58, 94, 0.92);
+  backdrop-filter: blur(4px);
+  color: #ffffff;
+  padding: 5px 10px;
+  border-radius: var(--radius-full);
+  font-size: 10px;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+@media (min-width: 640px) {
+  .radarBadge {
+    top: 14px;
+    left: 14px;
+    padding: 6px 12px;
+    font-size: 11px;
+  }
+}
+
+.radarDot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: var(--color-status-available);
+  box-shadow: 0 0 8px var(--color-status-available);
+  animation: pulse 1.5s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.6; transform: scale(1.2); }
+}
